@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgweather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-24 12:46+0000\n"
-"PO-Revision-Date: 2026-06-13 18:22+0700\n"
+"POT-Creation-Date: 2026-11-12 14:01+0000\n"
+"PO-Revision-Date: 2026-12-06 10:19+0700\n"
 "Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
 "Language: th\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. TRANSLATORS: This is the designation for the last (most west) timezone on Earth
 #. https://en.wikipedia.org/wiki/Anywhere_on_Earth
@@ -3537,11 +3537,11 @@ msgstr "ซาลซ์บูร์ก"
 
 #. A city in Austria
 msgid "Teesdorf"
-msgstr ""
+msgstr "เทส์ดอร์ฟ"
 
 #. A city in Austria
 msgid "Tulln"
-msgstr ""
+msgstr "ทุลน์"
 
 #. The capital of Austria.
 #. "Vienna" is the traditional English name.
@@ -3560,7 +3560,7 @@ msgstr "เซ็ลอัมเซ"
 
 #. A city in Austria
 msgid "Zeltweg"
-msgstr ""
+msgstr "เซลต์เวก"
 
 #. The capital of Azerbaijan.
 #. "Baku" is the traditional English name.
@@ -3591,7 +3591,7 @@ msgstr "แนสซอ"
 #. The name is also written "الحد".
 #.
 msgid "Al Hadd"
-msgstr ""
+msgstr "อัลฮัดด์"
 
 #. The capital of Bahrain.
 #. "Manama" is the traditional English name.
@@ -3614,7 +3614,7 @@ msgstr "ธากา"
 
 #. A city in Bangladesh
 msgid "Solpur"
-msgstr ""
+msgstr "โซลาปูร์"
 
 #. The capital of Barbados
 msgid "Bridgetown"
@@ -3661,11 +3661,11 @@ msgstr "แอนต์เวิร์ป"
 #. Belgium
 #.
 msgid "Beauvechain"
-msgstr ""
+msgstr "โบฟว์แช็ง"
 
 #. A city in Liège in Belgium
 msgid "Bierset"
-msgstr ""
+msgstr "เบียร์เซต์"
 
 #. The capital of Belgium.
 #. "Brussels" is the traditional English name.
@@ -3677,7 +3677,7 @@ msgstr "บรัสเซลส์"
 
 #. A city in Hainaut in Belgium
 msgid "Chièvres"
-msgstr ""
+msgstr "ชีเอฟร์"
 
 #. A city in Liège in Belgium
 msgid "Elsenborn"
@@ -3685,7 +3685,7 @@ msgstr "เอลเซนบอร์น"
 
 #. A city in Namur in Belgium
 msgid "Florennes"
-msgstr ""
+msgstr "ฟลอเรนเนส"
 
 #. A city in Hainaut in Belgium
 msgid "Gosselies"
@@ -3697,7 +3697,7 @@ msgstr "ไกลเนอ-โบรเคิล"
 
 #. A city in West-Flanders in Belgium
 msgid "Koksijde"
-msgstr ""
+msgstr "ค็อกไซด์"
 
 #. A city in West-Flanders in Belgium
 msgid "Oostende"
@@ -3734,10 +3734,8 @@ msgstr "เซนต์จอร์จ"
 msgid "Jakar"
 msgstr "จาการ์"
 
-#, fuzzy
-#| msgid "Tonga"
 msgid "Mongar"
-msgstr "ตองกา"
+msgstr "มองการ์"
 
 msgid "Paro"
 msgstr "ปาโร"
@@ -3786,7 +3784,7 @@ msgstr "ปูเอร์โตซัวเรซ"
 
 #. A city in Bolivia
 msgid "Reyes"
-msgstr ""
+msgstr "เรเยส"
 
 #. A city in Bolivia
 msgid "Riberalta"
@@ -3794,11 +3792,11 @@ msgstr "ริเบรัลตา"
 
 #. A city in Bolivia
 msgid "Roboré"
-msgstr ""
+msgstr "โรโบเร"
 
 #. A city in Bolivia
 msgid "Rurrenabaque"
-msgstr ""
+msgstr "รูร์เรนาบาเก"
 
 #. A city in Bolivia
 msgid "San Borja"
@@ -3845,11 +3843,11 @@ msgstr "วิลลามอนเตส"
 
 #. A city in Bolivia
 msgid "Viro Viro"
-msgstr ""
+msgstr "บิโรบิโร"
 
 #. A city in Bolivia
 msgid "Yacuiba"
-msgstr ""
+msgstr "ยากูอิบา"
 
 #. A city in Bosnia and Herzegovina
 msgid "Banja Luka"
@@ -3881,11 +3879,11 @@ msgstr "คาซาเน"
 
 #. A city in Botswana
 msgid "Letlhakane"
-msgstr ""
+msgstr "เลตลาคาเน"
 
 #. A city in Botswana
 msgid "Lokerane"
-msgstr ""
+msgstr "โลเคอเรน"
 
 #. A city in Botswana
 msgid "Maun"
@@ -3990,14 +3988,12 @@ msgid "Brasília"
 msgstr "บราซิเลีย"
 
 #. A city in Santa Catarina in Brazil
-#, fuzzy
-#| msgid "Brussels"
 msgid "Brusque"
-msgstr "บรัสเซลส์"
+msgstr "บรูสเก"
 
 #. A city in Pará in Brazil
 msgid "Cachimbo"
-msgstr ""
+msgstr "กาชิงบู"
 
 #. A city in Paraíba in Brazil
 msgid "Campina Grande"
@@ -4022,7 +4018,7 @@ msgstr "กัมปูสโดยอร์เดา"
 
 #. A city in Rio Grande do Sul in Brazil
 msgid "Canoas"
-msgstr ""
+msgstr "คาโนอาส"
 
 #. A city in Paraná in Brazil
 msgid "Cascavel"
@@ -4512,7 +4508,7 @@ msgstr "โรดทาวน์"
 
 #. A city in the British Virgin Islands
 msgid "The Mill"
-msgstr ""
+msgstr "เดอะมิลล์"
 
 #. The capital of Brunei
 msgid "Bandar Seri Begawan"
@@ -4626,7 +4622,7 @@ msgstr "เบ-แซงต์-แคทเธอรีน"
 
 #. A city in Quebec in Canada
 msgid "Baie-de-la-Trinité"
-msgstr ""
+msgstr "เบ-เดอ-ลา-ทรีนีเต"
 
 #. A city in Nunavut in Canada
 msgid "Baker Lake"
@@ -4679,7 +4675,7 @@ msgstr "เบลลาคูลา"
 
 #. A city in Quebec in Canada
 msgid "Bellin"
-msgstr ""
+msgstr "เบลแล็ง"
 
 #. A city in Manitoba in Canada
 msgid "Berens River"
@@ -4700,7 +4696,7 @@ msgstr "บลูริเวอร์"
 
 #. A city in British Columbia in Canada
 msgid "Boat Basin"
-msgstr ""
+msgstr "โบทเบซิน"
 
 #. A city in Ontario in Canada
 msgid "Borden"
@@ -4737,7 +4733,7 @@ msgstr "เบิร์นส์, ทะเลสาบ"
 
 #. A city in Yukon Territory in Canada
 msgid "Burwash Landing"
-msgstr ""
+msgstr "เบอร์วอช แลนดิ้ง"
 
 #. A city in Nova Scotia in Canada
 msgid "Caledonia"
@@ -4757,23 +4753,23 @@ msgstr "แคมป์เบลล์ริเวอร์"
 
 #. A city in Nova Scotia in Canada
 msgid "Canso"
-msgstr ""
+msgstr "แคนโซ"
 
 #. A city in Quebec in Canada
 msgid "Canton-Bégin"
-msgstr ""
+msgstr "กังตง-เบแฌ็ง"
 
 #. A city in Quebec in Canada
 msgid "Cap-Chat"
-msgstr ""
+msgstr "แคป-ชาต"
 
 #. A city in Quebec in Canada
 msgid "Cap-aux-Meules"
-msgstr ""
+msgstr "กัป-โอ-เมิล"
 
 #. A city in Quebec in Canada
 msgid "Cape Cove"
-msgstr ""
+msgstr "เคปโคฟ"
 
 #. A city in Nunavut in Canada
 msgid "Cape Dorset"
@@ -4781,19 +4777,19 @@ msgstr "เคปดอร์เซต"
 
 #. A city in Nunavut in Canada
 msgid "Cape Dyer"
-msgstr ""
+msgstr "เคปไดเออร์"
 
 #. A city in Northwest Territories in Canada
 msgid "Cape Parry"
-msgstr ""
+msgstr "เคปแพร์รี"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Cape Race"
-msgstr ""
+msgstr "เคปเรซ"
 
 #. A city in Alberta in Canada
 msgid "Cardston"
-msgstr ""
+msgstr "คาร์ดสตัน"
 
 #. A city in Nova Scotia in Canada
 msgid "Caribou Island"
@@ -4801,27 +4797,27 @@ msgstr "แคริบู, เกาะ"
 
 #. A city in Yukon Territory in Canada
 msgid "Carmacks"
-msgstr ""
+msgstr "คาร์แม็กส์"
 
 #. A city in Manitoba in Canada
 msgid "Carman"
-msgstr ""
+msgstr "คาร์แมน"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Cartwright"
-msgstr ""
+msgstr "คาร์ทไรท์"
 
 #. A city in British Columbia in Canada
 msgid "Castlegar"
-msgstr ""
+msgstr "คาสเซิลการ์"
 
 #. A city in Ontario in Canada
 msgid "Central Patricia"
-msgstr ""
+msgstr "เซนทรัลแพทริเซีย"
 
 #. A city in Ontario in Canada
 msgid "Chapleau"
-msgstr ""
+msgstr "ชาโปล"
 
 #. A city in Prince Edward Island in Canada
 msgid "Charlottetown"
@@ -4833,7 +4829,7 @@ msgstr "เชสเตอร์ฟิลด์อินเล็ต"
 
 #. A city in Quebec in Canada
 msgid "Chibougamau"
-msgstr ""
+msgstr "ชิบูกาโม"
 
 #. A city in Manitoba in Canada
 msgid "Churchill"
@@ -4841,11 +4837,11 @@ msgstr "เชอร์ชิลล์"
 
 #. A city in Nova Scotia in Canada
 msgid "Chéticamp"
-msgstr ""
+msgstr "เชติแคมป์"
 
 #. A city in Alberta in Canada
 msgid "Claresholm"
-msgstr ""
+msgstr "แคลร์โฮล์ม"
 
 #. A city in British Columbia in Canada
 msgctxt "City in British Columbia, Canada"
@@ -4886,11 +4882,11 @@ msgstr "คอรัลฮาร์เบอร์"
 
 #. A city in Alberta in Canada
 msgid "Coronation"
-msgstr ""
+msgstr "โคโรเนชั่น"
 
 #. A city in British Columbia in Canada
 msgid "Cranbrook"
-msgstr ""
+msgstr "แครนบรูก"
 
 #. A city in British Columbia in Canada
 msgctxt "City in British Columbia, Canada"
@@ -4907,7 +4903,7 @@ msgstr "ดอว์สัน"
 
 #. A city in British Columbia in Canada
 msgid "Dease Lake"
-msgstr ""
+msgstr "ดีสเลค"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Deer Lake"
@@ -4915,7 +4911,7 @@ msgstr "เดียร์, ทะเลสาบ"
 
 #. A city in Ontario in Canada
 msgid "Delhi"
-msgstr ""
+msgstr "เดลี"
 
 #. A city in Nova Scotia in Canada
 msgid "Dingwall"
@@ -4927,7 +4923,7 @@ msgstr "ดิปเปอร์ฮาร์เบอร์"
 
 #. A city in Alberta in Canada
 msgid "Drumheller"
-msgstr ""
+msgstr "ดรัมเฮลเลอร์"
 
 #. A city in Ontario in Canada
 msgctxt "City in Ontario, Canada"
@@ -4936,7 +4932,7 @@ msgstr "ดรายเด็น"
 
 #. A city in Northwest Territories in Canada
 msgid "Délįne"
-msgstr ""
+msgstr "เดลีเน"
 
 #. A city in Ontario in Canada
 msgid "Earlton"
@@ -4944,11 +4940,11 @@ msgstr "เอิร์ลตัน"
 
 #. A city in Saskatchewan in Canada
 msgid "East Poplar"
-msgstr ""
+msgstr "ป็อปลาร์ตะวันออก"
 
 #. A city in Saskatchewan in Canada
 msgid "Eastend"
-msgstr ""
+msgstr "อีสต์เอนด์"
 
 #. A city in Alberta in Canada
 msgid "Edmonton"
@@ -4956,11 +4952,11 @@ msgstr "เอดมันตัน"
 
 #. A city in Alberta in Canada
 msgid "Edson"
-msgstr ""
+msgstr "เอดสัน"
 
 #. A city in Ontario in Canada
 msgid "Elliot Lake"
-msgstr ""
+msgstr "เอลเลียต, ทะเลสาบ"
 
 #. A city in Prince Edward Island in Canada
 msgctxt "City in Prince Edward Island, Canada"
@@ -4969,27 +4965,27 @@ msgstr "เอลไมรา"
 
 #. A city in Alberta in Canada
 msgid "Embarras Portage"
-msgstr ""
+msgstr "แอมแบร์เร็สพอร์ทิจ"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Englee"
-msgstr ""
+msgstr "อิงกลี"
 
 #. A city in Nunavut in Canada
 msgid "Ennadai"
-msgstr ""
+msgstr "เอนนาได"
 
 #. A city in Ontario in Canada
 msgid "Erieau"
-msgstr ""
+msgstr "เอริโอ"
 
 #. A city in British Columbia in Canada
 msgid "Esquimalt"
-msgstr ""
+msgstr "เอสควิมอลต์"
 
 #. A city in Saskatchewan in Canada
 msgid "Estevan"
-msgstr ""
+msgstr "เอสเตแวน"
 
 #. A city in Alberta in Canada
 msgid "Esther"
@@ -5002,48 +4998,48 @@ msgstr "ยูรีกา"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Ferolle Point"
-msgstr ""
+msgstr "เฟอร์โรลล์พอยต์"
 
 #. A city in Manitoba in Canada
 msgid "Flin Flon"
-msgstr ""
+msgstr "ฟลินฟลอน"
 
 #. A city in Alberta in Canada
 msgid "Fort Chipewyan"
-msgstr ""
+msgstr "ฟอร์ตชิเพอไวอัน"
 
 #. A city in Northwest Territories in Canada
 msgid "Fort Good Hope"
-msgstr "ฟอร์ต กูดโฮป"
+msgstr "ฟอร์ตกูดโฮป"
 
 #. A city in British Columbia in Canada
 msgid "Fort Grahame"
-msgstr ""
+msgstr "ฟอร์ตเกรแฮม"
 
 #. A city in Alberta in Canada
 msgid "Fort McMurray"
-msgstr ""
+msgstr "ฟอร์ตแมคเมอร์เรย์"
 
 #. A city in British Columbia in Canada
 msgid "Fort Nelson"
-msgstr "ฟอร์ต เนลสัน"
+msgstr "ฟอร์ตเนลสัน"
 
 #. A city in Northwest Territories in Canada
 msgid "Fort Providence"
-msgstr "ฟอร์ต พรอวิเดนซ์"
+msgstr "ฟอร์ตพรอวิเดนซ์"
 
 #. A city in Northwest Territories in Canada
 msgid "Fort Simpson"
-msgstr "ฟอร์ต ซิมป์สัน"
+msgstr "ฟอร์ตซิมป์สัน"
 
 #. A city in Northwest Territories in Canada
 msgctxt "City in Northwest Territories, Canada"
 msgid "Fort Smith"
-msgstr "ฟอร์ต สมิธ"
+msgstr "ฟอร์ตสมิธ"
 
 #. A city in Quebec in Canada
 msgid "Fort-Rupert"
-msgstr ""
+msgstr "ฟอร์ต-รูเพิร์ต"
 
 #. A city in New Brunswick in Canada
 msgid "Fredericton"
@@ -5051,11 +5047,11 @@ msgstr "เฟรดริกตัน"
 
 #. A city in Ontario in Canada
 msgid "Front of Escott"
-msgstr ""
+msgstr "ฟรอนต์ออฟเอสคอตต์"
 
 #. A city in British Columbia in Canada
 msgid "Gabriola"
-msgstr ""
+msgstr "กาบริโอลา"
 
 #. A city in New Brunswick in Canada
 msgid "Gagetown"
@@ -5063,35 +5059,35 @@ msgstr "เกจทาวน์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Gander"
-msgstr ""
+msgstr "แกนเดอร์"
 
 #. A city in Quebec in Canada
 msgid "Gaspé"
-msgstr ""
+msgstr "กัสเป"
 
 #. A city in Quebec in Canada
 msgid "Gatineau"
-msgstr ""
+msgstr "กาตีโน"
 
 #. A city in Ontario in Canada
 msgid "Geraldton"
-msgstr ""
+msgstr "เจอรัลด์ตัน"
 
 #. A city in Manitoba in Canada
 msgid "Gillam"
-msgstr ""
+msgstr "กิลแลม"
 
 #. A city in Manitoba in Canada
 msgid "Gimli"
-msgstr ""
+msgstr "กิมลี"
 
 #. A city in Nunavut in Canada
 msgid "Gjoa Haven"
-msgstr ""
+msgstr "โจเฮเวน"
 
 #. A city in Ontario in Canada
 msgid "Goderich"
-msgstr ""
+msgstr "โกเดอริช"
 
 #. A city in British Columbia in Canada
 msgid "Golden"
@@ -5099,24 +5095,24 @@ msgstr "โกลเดน"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Goose Bay"
-msgstr "กูส เบย์"
+msgstr "กูสเบย์"
 
 #. A city in Ontario in Canada
 msgid "Gore Bay"
-msgstr ""
+msgstr "กอร์เบย์"
 
 #. A city in Manitoba in Canada
 msgctxt "City in Manitoba, Canada"
 msgid "Grand Rapids"
-msgstr "แกรนด์ แรพิดส์"
+msgstr "แกรนด์แรพิดส์"
 
 #. A city in Nova Scotia in Canada
 msgid "Grand-Etang"
-msgstr ""
+msgstr "แกรนด์เอตัง"
 
 #. A city in Alberta in Canada
 msgid "Grande Prairie"
-msgstr ""
+msgstr "แกรนด์แพรรี"
 
 #. A city in Nova Scotia in Canada
 msgctxt "City in Nova Scotia, Canada"
@@ -5125,7 +5121,7 @@ msgstr "กรีนวูด"
 
 #. A city in Yukon Territory in Canada
 msgid "Haines Junction"
-msgstr ""
+msgstr "เฮนส์จังก์ชัน"
 
 #. A city in Nova Scotia in Canada
 msgid "Halifax"
@@ -5133,11 +5129,11 @@ msgstr "แฮลิแฟกซ์"
 
 #. A city in Nunavut in Canada
 msgid "Hall Beach"
-msgstr "ฮอลล์ บีช"
+msgstr "ฮอลล์บีช"
 
 #. A city in Ontario in Canada
 msgid "Hallowell"
-msgstr ""
+msgstr "ฮัลโลเวลล์"
 
 #. A city in Ontario in Canada
 msgctxt "City in Ontario, Canada"
@@ -5146,19 +5142,19 @@ msgstr "แฮมิลตัน"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Harbour Breton"
-msgstr ""
+msgstr "ฮาร์เบอร์เรบตัน"
 
 #. A city in Quebec in Canada
 msgid "Harrington Harbour"
-msgstr ""
+msgstr "แฮร์ริงตันฮาร์เบอร์"
 
 #. A city in Quebec in Canada
 msgid "Havre-Saint-Pierre"
-msgstr ""
+msgstr "ฮาฟร์-แซ็ง-ปิแอร์"
 
 #. A city in Northwest Territories in Canada
 msgid "Hay River"
-msgstr ""
+msgstr "เฮย์ริเวอร์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgctxt "City in Newfoundland and Labrador, Canada"
@@ -5167,19 +5163,19 @@ msgstr "ฮีบรอน"
 
 #. A city in Ontario in Canada
 msgid "Heron Bay"
-msgstr ""
+msgstr "เฮรอนเบย์"
 
 #. A city in Alberta in Canada
 msgid "High Level"
-msgstr ""
+msgstr "ไฮเลเวล"
 
 #. A city in British Columbia in Canada
 msgid "Hollyburn"
-msgstr ""
+msgstr "ฮอลลีเบิร์น"
 
 #. A city in Northwest Territories in Canada
 msgid "Holman"
-msgstr ""
+msgstr "โฮลมัน"
 
 #. A city in British Columbia in Canada
 msgid "Hope"
@@ -5191,15 +5187,15 @@ msgstr "โฮปเดล"
 
 #. A city in Nunavut in Canada
 msgid "Igloolik"
-msgstr ""
+msgstr "อิกลูลิก"
 
 #. A city in Quebec in Canada
 msgid "Inoucdjouac"
-msgstr ""
+msgstr "อินุกจูอัก"
 
 #. A city in Northwest Territories in Canada
 msgid "Inuvik"
-msgstr ""
+msgstr "อินูวิก"
 
 #. A city in Nunavut in Canada
 msgid "Iqaluit"
@@ -5211,11 +5207,11 @@ msgstr "ไอแลนด์, ทะเลสาบ"
 
 #. A city in Quebec in Canada
 msgid "Ivugivik"
-msgstr ""
+msgstr "อิวูจิวิก"
 
 #. A city in Quebec in Canada
 msgid "Jacques-Cartier"
-msgstr ""
+msgstr "ฌาคส์-การ์ติเยร์"
 
 #. A city in Alberta in Canada
 msgctxt "City in Alberta, Canada"
@@ -5224,31 +5220,31 @@ msgstr "แจสเปอร์"
 
 #. A city in Quebec in Canada
 msgid "Jonquière"
-msgstr ""
+msgstr "จองกีแยร์"
 
 #. A city in British Columbia in Canada
 msgid "Kamloops"
-msgstr ""
+msgstr "คัมลูปส์"
 
 #. A city in Ontario in Canada
 msgid "Kapuskasing"
-msgstr ""
+msgstr "คาปุสกาซิง"
 
 #. A city in British Columbia in Canada
 msgid "Kelowna"
-msgstr ""
+msgstr "เคลโลว์นา"
 
 #. A city in Ontario in Canada
 msgid "Kenora"
-msgstr ""
+msgstr "เคโนรา"
 
 #. A city in Nova Scotia in Canada
 msgid "Kentville"
-msgstr ""
+msgstr "เคนต์วิลล์"
 
 #. A city in Saskatchewan in Canada
 msgid "Kindersley"
-msgstr ""
+msgstr "คินเดอร์สลีย์"
 
 #. A city in Ontario in Canada
 msgctxt "City in Ontario, Canada"
@@ -5257,51 +5253,51 @@ msgstr "คิงสตัน"
 
 #. A city in Quebec in Canada
 msgid "Koartac"
-msgstr ""
+msgstr "โคอาร์แทค"
 
 #. A city in Nunavut in Canada
 msgid "Kugaaruk"
-msgstr ""
+msgstr "คูการ์รุก"
 
 #. A city in Nunavut in Canada
 msgid "Kugluktuk"
-msgstr ""
+msgstr "คูกลุกตุค"
 
 #. A city in Quebec in Canada
 msgid "Kuujjuaq"
-msgstr ""
+msgstr "คูจจูอัค"
 
 #. A city in Quebec in Canada
 msgid "L'Anse-Saint-Jean"
-msgstr ""
+msgstr "ล็องส์-แซงต์-ฌอง"
 
 #. A city in Quebec in Canada
 msgid "L'Ascension"
-msgstr ""
+msgstr "ลาซ็องซียง"
 
 #. A city in Quebec in Canada
 msgid "L'Assomption"
-msgstr ""
+msgstr "ลัสซงป์ซียง"
 
 #. A city in Quebec in Canada
 msgid "La Baie"
-msgstr ""
+msgstr "ลาเบ"
 
 #. A city in Saskatchewan in Canada
 msgid "La Ronge"
-msgstr ""
+msgstr "ลารอนจ์"
 
 #. A city in Quebec in Canada
 msgid "La Tuque"
-msgstr ""
+msgstr "ลาตูเก"
 
 #. A city in Alberta in Canada
 msgid "Lac La Biche"
-msgstr ""
+msgstr "ลักลาบิเช"
 
 #. A city in British Columbia in Canada
 msgid "Lasqueti"
-msgstr ""
+msgstr "ลาสเควตี"
 
 #. A city in Saskatchewan in Canada
 msgid "Leader"
@@ -5313,15 +5309,15 @@ msgstr "ลีฟ, แม่น้ำ"
 
 #. A city in Quebec in Canada
 msgid "Lennoxville"
-msgstr ""
+msgstr "เลนน็อกซ์วิลล์"
 
 #. A city in Alberta in Canada
 msgid "Lethbridge"
-msgstr ""
+msgstr "เลธบริดจ์"
 
 #. A city in British Columbia in Canada
 msgid "Little Prairie"
-msgstr ""
+msgstr "ลิตเติลแพรรี"
 
 #. A city in Nova Scotia in Canada
 msgctxt "City in Nova Scotia, Canada"
@@ -5330,7 +5326,7 @@ msgstr "ลิเวอร์พูล"
 
 #. A city in Saskatchewan in Canada
 msgid "Lloydminster"
-msgstr ""
+msgstr "ลอยด์มินสเตอร์"
 
 #. A city in Ontario in Canada
 msgctxt "City in Ontario, Canada"
@@ -5339,63 +5335,63 @@ msgstr "ลอนดอน"
 
 #. A city in Quebec in Canada
 msgid "Longue-Pointe-de-Mingan"
-msgstr ""
+msgstr "ลองก์-ปวงต์-เดอ-แม็งก็อง"
 
 #. A city in Saskatchewan in Canada
 msgid "Lucky Lake"
-msgstr ""
+msgstr "ลักกี้เลค"
 
 #. A city in Manitoba in Canada
 msgid "Lynn Lake"
-msgstr ""
+msgstr "ลินน์เลค"
 
 #. A city in British Columbia in Canada
 msgid "Lytton"
-msgstr ""
+msgstr "ลิตตัน"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Makkovik"
-msgstr ""
+msgstr "มักโควิก"
 
 #. A city in Quebec in Canada
 msgid "Maniwaki"
-msgstr ""
+msgstr "มานิวากี"
 
 #. A city in Saskatchewan in Canada
 msgid "Maple Creek"
-msgstr ""
+msgstr "เมเปิลครีก"
 
 #. A city in Quebec in Canada
 msgid "Maricourt"
-msgstr ""
+msgstr "มารีกูร์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Mary's Harbour"
-msgstr ""
+msgstr "แมรีส์ฮาร์เบอร์"
 
 #. A city in Quebec in Canada
 msgid "Matagami"
-msgstr ""
+msgstr "มาทากามี"
 
 #. A city in Yukon Territory in Canada
 msgid "Mayo"
-msgstr ""
+msgstr "เมโย"
 
 #. A city in British Columbia in Canada
 msgid "McLeod Lake"
-msgstr ""
+msgstr "แมคเลาด์เลค"
 
 #. A city in Saskatchewan in Canada
 msgid "Meadow Lake"
-msgstr "เมโดว์, ทะเลสาบ"
+msgstr "เมโดว์เลค"
 
 #. A city in Alberta in Canada
 msgid "Medicine Hat"
-msgstr "เมดิซีน แฮต"
+msgstr "เมดิซีนแฮต"
 
 #. A city in Saskatchewan in Canada
 msgid "Melfort"
-msgstr ""
+msgstr "เมลฟอร์ต"
 
 #. A city in Manitoba in Canada
 msgctxt "City in Manitoba, Canada"
@@ -5412,15 +5408,15 @@ msgstr "มองก์ตัน"
 
 #. A city in Quebec in Canada
 msgid "Mont-Apica"
-msgstr ""
+msgstr "มงต์-อาปิกา"
 
 #. A city in Quebec in Canada
 msgid "Mont-Joli"
-msgstr ""
+msgstr "มงต์-โจลี"
 
 #. A city in Quebec in Canada
 msgid "Montmagny"
-msgstr ""
+msgstr "มงต์มาญี"
 
 #. A city in Quebec in Canada.
 #. The local name in French is "Montréal".
@@ -5430,60 +5426,60 @@ msgstr "มอนทรีออล"
 
 #. A city in Ontario in Canada
 msgid "Moosonee"
-msgstr ""
+msgstr "มูโซนี"
 
 #. A city in Manitoba in Canada
 msgid "Morden"
-msgstr ""
+msgstr "มอร์เดน"
 
 #. A city in Ontario in Canada
 msgid "Mount Forest"
-msgstr "เมานท์ ฟอเรสต์"
+msgstr "เมานท์ฟอเรสต์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Mount Pearl Park"
-msgstr ""
+msgstr "เมานท์เพิร์ลพาร์ก"
 
 #. A city in Ontario in Canada
 msgid "Muskoka Falls"
-msgstr ""
+msgstr "มัสโคกา, น้ำตก"
 
 #. A city in Northwest Territories in Canada
 msgid "Nahanni Butte"
-msgstr ""
+msgstr "นาแฮนนีบิวต์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Nain"
-msgstr ""
+msgstr "เนน"
 
 #. A city in British Columbia in Canada
 msgid "Nakusp"
-msgstr ""
+msgstr "นาคัสป์"
 
 #. A city in British Columbia in Canada
 msgid "Nanaimo"
-msgstr ""
+msgstr "นาไนโม"
 
 #. A city in British Columbia in Canada
 msgid "Nanoose Bay"
-msgstr ""
+msgstr "นานูสเบย์"
 
 #. A city in Ontario in Canada
 msgid "Nanticoke"
-msgstr ""
+msgstr "แนนทิโคก"
 
 #. A city in British Columbia in Canada
 msgctxt "City in British Columbia, Canada"
 msgid "Natal"
-msgstr ""
+msgstr "นาตาล"
 
 #. A city in Quebec in Canada
 msgid "Natashquan"
-msgstr ""
+msgstr "นาตาชควาน"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Neddy Harbour"
-msgstr ""
+msgstr "เนดดีฮาร์เบอร์"
 
 #. A city in British Columbia in Canada
 msgid "Nelson"
@@ -5491,23 +5487,23 @@ msgstr "เนลสัน"
 
 #. A city in Quebec in Canada
 msgid "New Carlisle"
-msgstr ""
+msgstr "นิวคาร์ไลล์"
 
 #. A city in Quebec in Canada
 msgid "Nicolet"
-msgstr ""
+msgstr "นิโคเลต์"
 
 #. A city in Saskatchewan in Canada
 msgid "Nipawin"
-msgstr ""
+msgstr "นิปาวิน"
 
 #. A city in Northwest Territories in Canada
 msgid "Norman Wells"
-msgstr "นอร์แมน เวลส์"
+msgstr "นอร์แมนเวลส์"
 
 #. A city in Quebec in Canada
 msgid "Normandin"
-msgstr ""
+msgstr "นอร์ม็องแด็ง"
 
 #. A city in Saskatchewan in Canada
 msgid "North Battleford"
@@ -5519,39 +5515,39 @@ msgstr "นอร์ทเบย์"
 
 #. A city in British Columbia in Canada
 msgid "North Kamloops"
-msgstr ""
+msgstr "นอร์ทแคมลูปส์"
 
 #. A city in Manitoba in Canada
 msgid "Norway House"
-msgstr ""
+msgstr "นอร์เวย์เฮาส์"
 
 #. A city in Quebec in Canada
 msgid "Notre-Dame-de-la-Salette"
-msgstr ""
+msgstr "น็อทร์-ดาม-เดอ-ลา-ซาแล็ตต์"
 
 #. A city in Quebec in Canada
 msgid "Nouveau-Comptoir"
-msgstr ""
+msgstr "นูโว-คอมป์ตัวร์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Nutak"
-msgstr ""
+msgstr "นูตัก"
 
 #. A city in British Columbia in Canada
 msgid "Ocean Falls"
-msgstr "โอเชียน ฟอลส์"
+msgstr "โอเชียนฟอลส์"
 
 #. A city in Yukon Territory in Canada
 msgid "Old Crow"
-msgstr ""
+msgstr "โอลด์โครว์"
 
 #. A city in Alberta in Canada
 msgid "Onefour"
-msgstr ""
+msgstr "วันโฟร์"
 
 #. A city in British Columbia in Canada
 msgid "Osoyoos"
-msgstr ""
+msgstr "โอโซโยส"
 
 #. The capital of Canada
 msgid "Ottawa"
@@ -5559,15 +5555,15 @@ msgstr "ออตตาวา"
 
 #. A city in Nunavut in Canada
 msgid "Pangnirtung"
-msgstr ""
+msgstr "แพงเนียร์ทุง"
 
 #. A city in Quebec in Canada
 msgid "Parent"
-msgstr ""
+msgstr "พาเรนต์"
 
 #. A city in Northwest Territories in Canada
 msgid "Paulatuk"
-msgstr ""
+msgstr "พอลลาทัก"
 
 #. A city in Alberta in Canada
 msgid "Peace River"
@@ -5575,11 +5571,11 @@ msgstr "พีซ, แม่น้ำ"
 
 #. A city in British Columbia in Canada
 msgid "Penticton"
-msgstr ""
+msgstr "เพนทิกตัน"
 
 #. A city in Ontario in Canada
 msgid "Petawawa"
-msgstr ""
+msgstr "เพทาวาวา"
 
 #. A city in Ontario in Canada
 msgid "Peterborough"
@@ -5587,47 +5583,47 @@ msgstr "ปีเตอร์โบโร"
 
 #. A city in Quebec in Canada
 msgid "Petite-Rivière"
-msgstr ""
+msgstr "เปอตีต-ริวีแยร์"
 
 #. A city in Manitoba in Canada
 msgid "Pilot Mound"
-msgstr ""
+msgstr "ไพล็อตเมานด์"
 
 #. A city in Alberta in Canada
 msgid "Pincher Creek"
-msgstr ""
+msgstr "พินเชอร์ครีก"
 
 #. A city in British Columbia in Canada
 msgid "Pitt Meadows"
-msgstr ""
+msgstr "พิตต์เมโดวส์"
 
 #. A city in Nunavut in Canada
 msgid "Pond Inlet"
-msgstr "พอนด์ อินเล็ต"
+msgstr "พอนด์อินเล็ต"
 
 #. A city in British Columbia in Canada
 msgid "Port Hardy"
-msgstr ""
+msgstr "พอร์ตฮาร์ดี"
 
 #. A city in British Columbia in Canada
 msgid "Port Simpson"
-msgstr "พอร์ต ซิมป์สัน"
+msgstr "พอร์ตซิมป์สัน"
 
 #. A city in Ontario in Canada
 msgid "Port Weller"
-msgstr "พอร์ต เวลเลอร์"
+msgstr "พอร์ตเวลเลอร์"
 
 #. A city in Quebec in Canada
 msgid "Port-Menier"
-msgstr ""
+msgstr "พอร์ต-เมอนีเย"
 
 #. A city in Quebec in Canada
 msgid "Portneuf"
-msgstr ""
+msgstr "ปอร์ตเนิฟ"
 
 #. A city in Quebec in Canada
 msgid "Poste-de-la-Baleine"
-msgstr ""
+msgstr "ป็อสต์-เดอ-ลา-บาแลน"
 
 #. A city in British Columbia in Canada
 msgid "Powell River"
@@ -5635,15 +5631,15 @@ msgstr "พาวเวลล์, แม่น้ำ"
 
 #. A city in Saskatchewan in Canada
 msgid "Prince Albert"
-msgstr ""
+msgstr "พรินซ์อัลเบิร์ต"
 
 #. A city in British Columbia in Canada
 msgid "Prince George"
-msgstr "ปรินซ์จอร์จ"
+msgstr "พรินซ์จอร์จ"
 
 #. A city in British Columbia in Canada
 msgid "Prince Rupert"
-msgstr ""
+msgstr "พรินซ์รูเพิร์ต"
 
 #. A city in British Columbia in Canada
 msgctxt "City in British Columbia, Canada"
@@ -5652,11 +5648,11 @@ msgstr "พรินซ์ตัน"
 
 #. A city in Quebec in Canada
 msgid "Puvirnituq"
-msgstr ""
+msgstr "ปูเวียนนิตุก"
 
 #. A city in Nunavut in Canada
 msgid "Qikiqtarjuaq"
-msgstr ""
+msgstr "คิกิคทาร์จูแอ็ค"
 
 #. A city in Quebec in Canada.
 #. The local name in French is "Québec".
@@ -5667,19 +5663,19 @@ msgstr "ควิเบก"
 
 #. A city in British Columbia in Canada
 msgid "Queen Charlotte"
-msgstr "ควีน ชาร์ลอตต์"
+msgstr "ควีนชาร์ลอตต์"
 
 #. A city in British Columbia in Canada
 msgid "Quesnel"
-msgstr ""
+msgstr "เควสเนล"
 
 #. A city in Quebec in Canada
 msgid "Radisson"
-msgstr ""
+msgstr "เรดิสัน"
 
 #. A city in Nunavut in Canada
 msgid "Rankin Inlet"
-msgstr ""
+msgstr "แรงกินอินเล็ต"
 
 #. A city in Alberta in Canada
 msgid "Red Deer"
@@ -5695,7 +5691,7 @@ msgstr "ริไจนา"
 
 #. A city in Nunavut in Canada
 msgid "Repulse Bay"
-msgstr ""
+msgstr "รีพัลส์เบย์"
 
 #. A city in Nunavut in Canada
 msgid "Resolute"
@@ -5703,23 +5699,23 @@ msgstr "รีโซลูต"
 
 #. A city in British Columbia in Canada
 msgid "Revelstoke"
-msgstr ""
+msgstr "เรเวลสโตก"
 
 #. A city in Quebec in Canada
 msgid "Rivière-du-Loup"
-msgstr ""
+msgstr "ริเวียร์-ดู-ลูป"
 
 #. A city in Quebec in Canada
 msgid "Rivière-la-Madeleine"
-msgstr ""
+msgstr "ริเวียร์-ลา-มาเดอลีน"
 
 #. A city in Quebec in Canada
 msgid "Roberval"
-msgstr ""
+msgstr "โรเบอร์วัล"
 
 #. A city in Saskatchewan in Canada
 msgid "Rockglen"
-msgstr ""
+msgstr "ร็อคเกลน"
 
 #. A city in Alberta in Canada
 msgid "Rocky Mountain House"
@@ -5727,7 +5723,7 @@ msgstr "ร็อกกีเมาน์เทนเฮาส์"
 
 #. A city in British Columbia in Canada
 msgid "Rocky Point"
-msgstr ""
+msgstr "ร็อกกีพอยต์"
 
 #. A city in Saskatchewan in Canada
 msgid "Rosetown"
@@ -5735,11 +5731,11 @@ msgstr "โรสทาวน์"
 
 #. A city in Quebec in Canada
 msgid "Rouyn"
-msgstr ""
+msgstr "รูอิน"
 
 #. A city in Northwest Territories in Canada
 msgid "Sachs Harbour"
-msgstr ""
+msgstr "ซาคส์ฮาร์เบอร์"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Saint Anthony"
@@ -5768,91 +5764,91 @@ msgstr "เซนต์สตีเฟน"
 
 #. A city in Quebec in Canada
 msgid "Saint-Anicet"
-msgstr ""
+msgstr "แซ็ง-อะนิเซต"
 
 #. A city in Quebec in Canada
 msgid "Saint-Chrysostome"
-msgstr ""
+msgstr "แซ็ง-ครีซอสตอม"
 
 #. A city in Quebec in Canada
 msgid "Saint-Fabien"
-msgstr ""
+msgstr "แซ็ง-ฟาเบียง"
 
 #. A city in Quebec in Canada
 msgid "Saint-François"
-msgstr ""
+msgstr "แซ็ง-ฟรองซัวส์"
 
 #. A city in Quebec in Canada
 msgid "Saint-Henri-de-Taillon"
-msgstr ""
+msgstr "แซ็ง-อ็องรี-เดอ-ไตยง"
 
 #. A city in Quebec in Canada
 msgid "Saint-Jean"
-msgstr ""
+msgstr "แซ็ง-ฌอง"
 
 #. A city in Quebec in Canada
 msgid "Saint-Joachim"
-msgstr ""
+msgstr "แซ็ง-ฌออาคิม"
 
 #. A city in Quebec in Canada
 msgid "Saint-Jovite"
-msgstr ""
+msgstr "แซ็ง-โฌวิต"
 
 #. A city in Quebec in Canada
 msgid "Sainte-Anne-de-la-Pocatière"
-msgstr ""
+msgstr "แซ็ง-ตาน-เดอ-ลา-โปกาติแยร์"
 
 #. A city in British Columbia in Canada
 msgid "Salmon Arm"
-msgstr ""
+msgstr "แซลมอนอาร์ม"
 
 #. A city in British Columbia in Canada
 msgid "Sandspit"
-msgstr ""
+msgstr "แซนด์สปิต"
 
 #. A city in Ontario in Canada
 msgid "Sarnia"
-msgstr ""
+msgstr "ซาร์เนีย"
 
 #. A city in Saskatchewan in Canada
 msgid "Saskatoon"
-msgstr ""
+msgstr "แซสคาทูน"
 
 #. A city in Ontario in Canada
 msgid "Sault Sainte Marie"
-msgstr "ซูต์ เซนต์ มารี"
+msgstr "ซูต์เซนต์มารี"
 
 #. A city in Quebec in Canada
 msgid "Schefferville"
-msgstr ""
+msgstr "เชฟเฟอร์วิลล์"
 
 #. A city in Alberta in Canada
 msgid "Seebe"
-msgstr ""
+msgstr "ซีบี"
 
 #. A city in Quebec in Canada
 msgid "Senneville"
-msgstr ""
+msgstr "เซนเนวิลล์"
 
 #. A city in Quebec in Canada
 msgid "Sept-Îles"
-msgstr ""
+msgstr "เซปต์-อีลส์"
 
 #. A city in Quebec in Canada
 msgid "Shawinigan"
-msgstr ""
+msgstr "ชอวินิแกน"
 
 #. A city in Nova Scotia in Canada
 msgid "Sheet Harbour"
-msgstr "ชีต ฮาร์เบอร์"
+msgstr "ชีตฮาร์เบอร์"
 
 #. A city in Quebec in Canada
 msgid "Sherbrooke"
-msgstr ""
+msgstr "เชอร์บรูก"
 
 #. A city in Yukon Territory in Canada
 msgid "Shingle Point"
-msgstr ""
+msgstr "ชิงเกิลพอยต์"
 
 #. A city in Ontario in Canada
 msgid "Sioux Lookout"
@@ -5860,15 +5856,15 @@ msgstr "ซูลุกเอาต์"
 
 #. A city in Alberta in Canada
 msgid "Slave Lake"
-msgstr ""
+msgstr "สเลฟเลค"
 
 #. A city in British Columbia in Canada
 msgid "Smithers"
-msgstr ""
+msgstr "สมิเธอร์ส"
 
 #. A city in Yukon Territory in Canada
 msgid "Snag"
-msgstr ""
+msgstr "สแน็ก"
 
 #. A city in Saskatchewan in Canada
 msgctxt "City in Saskatchewan, Canada"
@@ -5881,11 +5877,11 @@ msgstr "สปิริต, แม่น้ำ"
 
 #. A city in Saskatchewan in Canada
 msgid "Spiritwood"
-msgstr ""
+msgstr "สปิริตวูด"
 
 #. A city in British Columbia in Canada
 msgid "Squamish"
-msgstr ""
+msgstr "สควอมิช"
 
 #. A city in British Columbia in Canada
 msgid "Stephen"
@@ -5906,15 +5902,15 @@ msgstr "สจ๊วต"
 
 #. A city in Quebec in Canada
 msgid "Stoneham"
-msgstr ""
+msgstr "สโตนแฮม"
 
 #. A city in Saskatchewan in Canada
 msgid "Stony Rapids"
-msgstr ""
+msgstr "สโตนีแรพิดส์"
 
 #. A city in Ontario in Canada
 msgid "Sudbury"
-msgstr ""
+msgstr "ซัดเบอรี"
 
 #. A city in British Columbia in Canada
 msgid "Summerland"
@@ -5926,7 +5922,7 @@ msgstr "ซัมเมอร์ไซด์"
 
 #. A city in Manitoba in Canada
 msgid "Swan River"
-msgstr ""
+msgstr "สวอนริเวอร์"
 
 #. A city in Saskatchewan in Canada
 msgid "Swift Current"
@@ -5939,23 +5935,23 @@ msgstr "ซิดนีย์"
 
 #. A city in Nunavut in Canada
 msgid "Taloyoak"
-msgstr ""
+msgstr "ทาโลโยอัก"
 
 #. A city in Newfoundland and Labrador in Canada
 msgid "Terra Nova"
-msgstr ""
+msgstr "เทอร์ราโนวา"
 
 #. A city in British Columbia in Canada
 msgid "Terrace"
-msgstr ""
+msgstr "เทอร์เรซ"
 
 #. A city in Yukon Territory in Canada
 msgid "Teslin"
-msgstr ""
+msgstr "เทสลิน"
 
 #. A city in Manitoba in Canada
 msgid "The Pas"
-msgstr ""
+msgstr "เดอะพา"
 
 #. A city in Manitoba in Canada
 msgid "Thompson"
@@ -5963,7 +5959,7 @@ msgstr "ทอมป์สัน"
 
 #. A city in Alberta in Canada
 msgid "Three Hills"
-msgstr ""
+msgstr "ทรีฮิลส์"
 
 #. A city in Ontario in Canada
 msgid "Thunder Bay"
@@ -5971,19 +5967,19 @@ msgstr "ทันเดอร์เบย์"
 
 #. A city in Prince Edward Island in Canada
 msgid "Tignish"
-msgstr ""
+msgstr "ทิกนิช"
 
 #. A city in Ontario in Canada
 msgid "Timmins"
-msgstr ""
+msgstr "ทิมมินส์"
 
 #. A city in Ontario in Canada
 msgid "Tobermory"
-msgstr ""
+msgstr "โทเบอร์มอรี"
 
 #. A city in British Columbia in Canada
 msgid "Tofino"
-msgstr ""
+msgstr "โทฟีโน"
 
 #. A city in Ontario in Canada
 msgid "Toronto"
@@ -5991,7 +5987,7 @@ msgstr "โทรอนโต"
 
 #. A city in British Columbia in Canada
 msgid "Tow Hill"
-msgstr ""
+msgstr "โทว์ฮิลล์"
 
 #. A city in Ontario in Canada
 msgctxt "City in Ontario, Canada"
